@@ -1,4 +1,4 @@
-
+// Find guarded alloca calls
 
 import cpp
 import semmle.code.cpp.controlflow.Guards
