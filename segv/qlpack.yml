@@ -1,0 +1,6 @@
+---
+name: ghsecuritylabctf/segv
+version: 0.0.0
+library: false
+dependencies:
+  codeql/cpp-all: "*"
